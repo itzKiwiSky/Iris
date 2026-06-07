@@ -1,0 +1,25 @@
+{
+    "window": {
+        "screenWidth": 800,
+        "screenHeight": 600,
+        "viewportWidth": 800,
+        "viewportHeight": 600,
+        "title": "hello",
+        "resizable": false,
+        "fullscreen": false,
+        "fps": 60,
+        "backgroundColor": "#000000",
+        "filter": "nearest"
+    },
+    "modules": [
+        "graphics",
+        "timer",
+        "audio"
+    ],
+    "application": {
+        "icon": "",
+        "packageID": "",
+        "version": "0.0.1",
+        "company": ""
+    }
+}

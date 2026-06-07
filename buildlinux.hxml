@@ -1,0 +1,9 @@
+--library raylib-hx
+--library taiyo
+--cpp bin
+-D analyzer-optimize
+-dce full
+-D no_console
+-D linux
+-cp source
+--main Main
